@@ -91,6 +91,7 @@ h3{font-size:1.2rem;color:var(--navy2);margin:1.2em 0 .4em}
 .author{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
   display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
 .author img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+.author img.author-mark{border-radius:18px;object-fit:contain;background:var(--navy)}
 .author .who{flex:1 1 320px}
 .author h2,.author h3{margin-top:0}
 .oab{display:inline-block;background:#eef2f8;border:1px solid var(--line);border-radius:8px;
