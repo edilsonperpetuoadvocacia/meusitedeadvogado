@@ -20,9 +20,7 @@ img{max-width:100%}
 .topbar a{color:#fff;text-decoration:none;font-weight:600}
 header.site{background:var(--navy);color:#fff;padding:22px 0 0}
 .brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}
-.brand .mark{flex:0 0 auto;width:56px;height:56px;border:2px solid var(--gold);border-radius:12px;
-  display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;
-  font-size:1.9rem;font-weight:700;color:var(--gold)}
+.brand .mark{flex:0 0 auto;width:56px;height:56px;border-radius:12px;display:block}
 .brand .name{font-family:Georgia,"Times New Roman",serif;font-size:1.85rem;font-weight:700;letter-spacing:.01em;line-height:1.15}
 .brand .sub{font-size:.85rem;color:#c8d4e4;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
 nav.sections{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;padding-bottom:16px}
@@ -128,7 +126,8 @@ h3{font-size:1.2rem;color:var(--navy2);margin:1.2em 0 .4em}
 /* Rodapé institucional */
 footer.site{background:var(--navy2);color:#c8d4e4;padding:42px 0 110px;margin-top:20px;font-size:.98rem}
 footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
-footer.site h3{color:#fff;font-family:Georgia,serif;margin:0 0 10px}
+footer.site h3{color:#fff;font-family:Georgia,serif;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+footer.site .mark-footer{width:34px;height:34px;border-radius:8px;display:block}
 footer.site a{color:#fff;text-decoration:none}
 footer.site a:hover{text-decoration:underline}
 footer.site ul{list-style:none;margin:0;padding:0}

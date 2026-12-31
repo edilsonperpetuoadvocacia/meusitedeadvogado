@@ -1,0 +1,12 @@
+{
+  "name": "Perpetuo Advocacia",
+  "short_name": "Perpetuo",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#12294d",
+  "theme_color": "#12294d",
+  "icons": [
+    { "src": "/favicon.svg?v=20261231", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
